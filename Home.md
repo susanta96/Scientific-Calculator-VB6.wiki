@@ -1,5 +1,5 @@
 # !! Welcome to the Scientific-Calculator-VB6 !!
-![Keylogger hidden Window](https://drive.google.com/open?id=1X9vQCg0fvwp4Vv27knxyQvBGO_7Ch_-M)
-![Keylogger Save Entire Logs in .txt File](https://drive.google.com/open?id=16qsGzlQQ6kpe67tXgziCKGD8Yz8CtqWm)
-![keylogger sends the logs to me when it get's internet ](https://drive.google.com/open?id=1P0aN_S8TiOym28C9IAfsfNpa6YR62dwf)
+![Keylogger hidden Window](http://i1126.photobucket.com/albums/l615/susanta_boss/key1_zpsmfr72snh.jpg)
+![Keylogger Save Entire Logs in .txt File](http://i1126.photobucket.com/albums/l615/susanta_boss/key2_zpsu3eypri0.png)
+![keylogger sends the logs to me when it's get internet ](http://i1126.photobucket.com/albums/l615/susanta_boss/key3_zps3v5ivrve.png)
 ***
